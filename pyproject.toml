@@ -1,0 +1,19 @@
+[project]
+name = "pangrid"
+version = "0.1.0"
+description = "namespace package demo"
+readme = "ReadMe.md"
+authors = [
+    { name = "John Hanley", email = "jhanley634@users.noreply.github.com" }
+]
+requires-python = ">= 3.15"
+dependencies = [
+    "pandas >= 3.1.1",
+]
+
+[project.scripts]
+pangrid = "pangrid:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
